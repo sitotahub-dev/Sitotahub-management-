@@ -1,68 +1,168 @@
-🍰 SWEET HOUSE | Bakery Management System
+# 🍰 SWEET HOUSE — Bakery Management System
 
-Welcome to Sweet House! 🧁
+<p align="center">
+  <strong>Freshness and Happiness in Every Bite!</strong>
+</p>
 
-Sweet House is a simple and attractive bakery management website that allows customers to choose their favorite bakery products, enter quantities, and automatically calculate the total price.
+<p align="center">
+  A modern bakery ordering website built with Python, Flask, SQLite, HTML, CSS, and JavaScript.
+</p>
 
-✨ Features
+---
 
-🥖 Browse bakery products.
+## 💜 About the Project
 
-🛒 Select products customers want.
+**SWEET HOUSE** is a web-based Bakery Management System designed to make bakery ordering simple, fast, and convenient.
 
-🔢 Enter product quantities.
+Customers can explore bakery products, choose their desired quantities, add products to their shopping cart, and automatically calculate the total price in Ethiopian Birr (ETB).
 
-💰 Automatically calculate prices.
+This project combines frontend development, backend programming, and database management into one practical application.
 
-🧾 Display the total amount.
+## ✨ Features
 
-🎨 Attractive and user-friendly interface.
+- 🍞 Display bakery products and prices.
+- 🛒 Add products to the shopping cart.
+- 🔢 Select product quantities.
+- 🧮 Automatically calculate total prices.
+- ❌ Remove products from the cart.
+- 🧹 Clear the shopping cart.
+- 📦 Place and save customer orders.
+- 💾 Store products and orders in SQLite.
+- 📱 Responsive website design.
+- 💜 Attractive purple and pink interface.
 
-📱 Responsive website design.
+## 🛠️ Technologies Used
 
-⚡ Fast and easy ordering experience.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Website design |
+| JavaScript | Interactive features |
+| Python | Backend programming |
+| Flask | Web framework |
+| SQLite | Database management |
 
-🍩 Bakery ProductsProductPrice (ETB)Bread10Donut40Koker20Boboleno30Sambusa20Kukes70Difo100Yogurt130Cake150Ice Cream200Keta100Slice Bread70Halewa80Beklewa100🛠️ Technologies Used
+## 🍩 Bakery Product Menu
 
-HTML – Website structure
+| No. | Product | Price |
+|---:|---|---:|
+| 1 | Bread | 10 ETB |
+| 2 | Donut | 40 ETB |
+| 3 | Koker | 20 ETB |
+| 4 | Boboleno | 30 ETB |
+| 5 | Sambusa | 20 ETB |
+| 6 | Kukes | 70 ETB |
+| 7 | Difo | 100 ETB |
+| 8 | Yogurt | 130 ETB |
+| 9 | Cake | 150 ETB |
+| 10 | Ice Cream | 200 ETB |
+| 11 | Keta | 100 ETB |
+| 12 | Slacebread | 70 ETB |
+| 13 | Halewa | 80 ETB |
+| 14 | Beklewa | 100 ETB |
 
-CSS – Styling and design
+## 📂 Project Structure
 
-JavaScript – Price calculation and interactions
+```text
+SWEET_HOUSE/
+│
+├── app.py
+├── database.py
+├── sweet_house.db
+│
+├── templates/
+│   └── index.html
+│
+└── static/
+    ├── style.css
+    └── script.js
+```
 
-Python – Backend development
+## ⚙️ Installation and Setup
 
-SQL – Database management
+### 1. Clone the repository
 
-🚀 How It Works
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-Open the Sweet House website.
+### 2. Open the project folder
 
-Browse the available bakery products.
+```bash
+cd SWEET_HOUSE
+```
 
-Choose your favorite products.
+### 3. Install Flask
 
-Enter the quantity.
+```bash
+python -m pip install flask
+```
 
-The system calculates the total price automatically.
+### 4. Create the database
 
-View your final order total in Ethiopian Birr (ETB).
+```bash
+python database.py
+```
 
-📂 Project StructureSWEET-HOUSE/ │ ├── index.html ├── style.css ├── script.js │ ├── backend/ │ └── app.py │ ├── database/ │ └── bakery.db │ └── README.md🎯 Project Goal
+### 5. Run the application
 
-The goal of Sweet House is to make bakery ordering and price calculation easier, faster, and more organized through technology.
+```bash
+python app.py
+```
 
-👩‍💻 Developer
+### 6. Open the website
 
-Sitota Belay
+Visit this address in your browser:
 
-💜 Future Programmer | Always Learning
+```text
+http://127.0.0.1:5000
+```
 
-📌 Project Status
+## 🗄️ Database Information
 
-🚧 Currently under development.
+SWEET HOUSE uses SQLite to store information.
 
-⭐ If you like this project, don't forget to give it a star!
+The database contains three main tables:
 
-SWEET HOUSE – Every Bite Is Special! 🍰💜
+- **products** — stores bakery product names and prices.
+- **orders** — stores customer orders and total prices.
+- **order_items** — stores the products and quantities in each order.
 
+## 🚀 Future Improvements
+
+- [ ] Admin Dashboard
+- [ ] Product Management System
+- [ ] Customer Management
+- [ ] Order History
+- [ ] Sales Reports
+- [ ] Product Images
+- [ ] Customer Login System
+- [ ] Online Website Deployment
+
+## 🎯 Project Goal
+
+The main goal of SWEET HOUSE is to demonstrate how technology can simplify bakery management and customer ordering.
+
+It is also a practical learning project for developing skills in Python, web development, and SQL databases.
+
+## 👩‍💻 Developer
+
+**Sitota Belay**
+
+- Aspiring Software Developer
+- Python Learner
+- Web Development Enthusiast
+
+## 💜 Special Message
+
+> "Great things start with small ideas, creativity, and consistent practice."
+
+---
+
+<p align="center">
+  🍰 SWEET HOUSE 🍰
+  <br>
+  <strong>Freshness and Happiness in Every Bite!</strong>
+  <br>
+  Made with 💜 and Python.
+</p>
