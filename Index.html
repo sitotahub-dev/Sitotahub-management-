@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweet-house Bakery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="awning"></div>
+  <header>
+    <h1>Sweet-house</h1>
+    <p>Choose what you want and how many. We calculate the total.</p>
+  </header>
+  <main>
+    <section id="menu"></section>
+    <aside>
+      <h2>Your order</h2>
+      <input id="name" placeholder="Your name" aria-label="Your name">
+      <div id="list"></div>
+      <div id="total" aria-live="polite"></div>
+      <button class="wide" id="order">Place order</button>
+      <button class="wide" id="clear">Clear order</button>
+      <p id="msg"></p>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
