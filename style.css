@@ -1,0 +1,200 @@
+
+/* =================================
+   SWEET HOUSE - BAKERY WEBSITE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff5f8;
+    color: #352438;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #8e44ad, #e84393);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #4b245c;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffb6d5;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    margin: 35px 0;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(80, 30, 80, 0.08);
+}
+
+section h2 {
+    color: #963c91;
+    margin-bottom: 20px;
+}
+
+/* WELCOME */
+
+.welcome {
+    text-align: center;
+    padding: 55px 20px;
+    background: linear-gradient(135deg, #fbd3e9, #bbd2ff);
+}
+
+.welcome h2 {
+    color: #4b245c;
+    font-size: 30px;
+}
+
+/* PRODUCTS */
+
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: #fff5fa;
+    border: 1px solid #f2d5e7;
+    border-radius: 14px;
+    padding: 22px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(120, 50, 120, 0.15);
+}
+
+.product-card h3 {
+    color: #713b78;
+    margin-bottom: 12px;
+}
+
+.product-card p {
+    margin: 10px 0;
+    font-weight: bold;
+    color: #e84393;
+}
+
+.product-card input {
+    width: 65px;
+    padding: 8px;
+    border: 1px solid #d6a6cc;
+    border-radius: 7px;
+    margin: 10px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #a044a0;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e84393;
+    transform: scale(1.04);
+}
+
+/* CART */
+
+#cart-items {
+    margin: 20px 0;
+    line-height: 2;
+}
+
+#order {
+    border-top: 5px solid #e84393;
+}
+
+#total-price {
+    color: #e84393;
+    font-size: 24px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #4b245c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    line-height: 2;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+}
